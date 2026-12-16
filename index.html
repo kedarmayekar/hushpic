@@ -3,48 +3,88 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="HushPic is an Android app for creating encrypted picture messages and sharing them through the apps you already use.">
-  <meta name="theme-color" content="#101426">
-  <title>HushPic for Android | Starforger</title>
+  <meta name="theme-color" content="#0a0d20">
+  <title>HushPic for Android · Hide encrypted messages in pictures</title>
+  <meta name="description" content="Hide an encrypted note in a picture with HushPic for Android. Learn how to exchange invites, send the original file and reveal a message.">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header class="site-header wrap">
-    <a class="brand" href="./"><span class="brand-mark" aria-hidden="true"></span> HushPic</a>
-    <nav aria-label="Main navigation">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="wrap">
+    <a class="brand" href="./"><span aria-hidden="true">✦</span> HushPic</a>
+    <nav aria-label="Main">
+      <a href="#how-it-works">How it works</a>
+      <a href="#help">Help</a>
       <a href="https://kedarmayekar.github.io/hushpic-privacy/">Privacy</a>
-      <a href="mailto:hushpicapp@gmail.com">Support</a>
     </nav>
   </header>
 
-  <main class="wrap">
-    <section class="hero" aria-labelledby="headline">
-      <div class="hero-copy">
-        <p class="platform">HushPic for Android</p>
-        <h1 id="headline">Send a picture.<br><em>Keep the message private.</em></h1>
-        <p class="intro">Create encrypted picture messages on your device and send them through the apps you already use.</p>
-        <a class="button" href="#how-it-works">See how it works <span aria-hidden="true">↓</span></a>
+  <main id="main" class="wrap">
+    <section class="hero" aria-labelledby="title">
+      <div>
+        <p class="label">HushPic for Android</p>
+        <h1 id="title">A private note <em>inside a picture.</em></h1>
+        <p class="intro">Choose a photo and write a message. HushPic encrypts the note on your phone and hides it in the image. The picture stays visible.</p>
+        <a class="button" href="#how-it-works">Send your first message <span aria-hidden="true">↓</span></a>
       </div>
-      <div class="hero-art" aria-hidden="true">
-        <div class="picture"><span class="lock"></span></div>
-      </div>
+      <details class="demo">
+        <summary>
+          <span class="scene" aria-hidden="true"><span class="moon"></span></span>
+          <span class="show">Reveal sample message</span>
+          <span class="hide">Hide sample message</span>
+        </summary>
+        <p>Meet me by the lake<br>when the stars come out. <span aria-hidden="true">✦</span></p>
+      </details>
     </section>
 
-    <section id="how-it-works" class="guide" aria-labelledby="guide-title">
-      <h2 id="guide-title">How HushPic works</h2>
+    <section id="how-it-works" aria-labelledby="steps">
+      <h2 id="steps">From invite to inbox</h2>
       <ol>
-        <li><h3>Exchange an invitation</h3><p>Share a HushPic invitation so someone can send encrypted messages to your profile.</p></li>
-        <li><h3>Create a message</h3><p>Choose a picture and compose your message. HushPic encrypts it on your Android device.</p></li>
-        <li><h3>Share and open</h3><p>Send the encrypted picture through an app of your choice. Your recipient can open it in HushPic.</p></li>
+        <li>
+          <h3>Exchange invites</h3>
+          <p>Both of you need HushPic. Create a profile on each phone, then scan each other’s QR codes or exchange invitation files.</p>
+        </li>
+        <li>
+          <h3>Hide your note</h3>
+          <p>Take a photo or pick one from your gallery. Choose your recipient, write your note and encrypt it. Add a custom font, GIF or effect for the reveal.</p>
+        </li>
+        <li>
+          <h3>Send the file</h3>
+          <p>Share the <strong>.hushpic</strong> file through your preferred app. Your recipient opens it in HushPic and selects you as the sender to read the note.</p>
+        </li>
       </ol>
-      <p>HushPic uses a profile stored on your device, so you can get started without registering for an online account.</p>
+    </section>
+
+    <section id="help" aria-labelledby="questions">
+      <div>
+        <h2 id="questions">HushPic help</h2>
+        <a href="mailto:hushpicapp@gmail.com">Email support ↗</a>
+      </div>
+      <div class="answers">
+        <details open>
+          <summary>Which file should I send?</summary>
+          <p>Choose <strong>.hushpic</strong> first. If your sharing app blocks that format, choose <strong>ZIP archive</strong>. For <strong>Original PNG</strong>, attach it as a file or document. Sending it as a photo can compress the image and damage the message.</p>
+        </details>
+        <details>
+          <summary>Why won’t my message open?</summary>
+          <p>Check that you saved the sender’s invite and selected the right sender. If you received a resized picture or screenshot, ask for the original .hushpic file or ZIP archive.</p>
+        </details>
+        <details>
+          <summary>What does one-time decrypt do?</summary>
+          <p>It limits a message to one opening on the receiving device. Finish reading before you close it. Screenshots and copies on other devices are outside this protection.</p>
+        </details>
+        <details>
+          <summary>Where are my messages and keys stored?</summary>
+          <p>HushPic creates your profile and keeps your private keys on your device. You can use it without an online account. Clearing app storage deletes your keys and can make old messages unreadable.</p>
+          <p>The app you use to share a file handles delivery. See the <a href="https://kedarmayekar.github.io/hushpic-privacy/">privacy policy</a> for details about sharing, ads and optional downloads.</p>
+        </details>
+      </div>
     </section>
   </main>
-
-  <footer class="site-footer wrap">
-    <p>HushPic by Starforger</p>
+  <footer class="wrap">
+    <span>HushPic by Starforger</span>
     <a href="https://kedarmayekar.github.io/hushpic-privacy/">Privacy policy</a>
-    <a href="mailto:hushpicapp@gmail.com">Contact support</a>
+    <a href="mailto:hushpicapp@gmail.com">hushpicapp@gmail.com</a>
   </footer>
 </body>
 </html>
