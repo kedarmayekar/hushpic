@@ -3,86 +3,139 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#0a0d20">
-  <title>HushPic for Android · Hide encrypted messages in pictures</title>
-  <meta name="description" content="Hide an encrypted note in a picture with HushPic for Android. Learn how to exchange invites, send the original file and reveal a message.">
+  <meta name="theme-color" content="#101119">
+  <title>HushPic for Android | Hide an encrypted note in a picture</title>
+  <meta name="description" content="HushPic is an Android app for hiding encrypted notes in pictures. Exchange invites, personalize your reveal, and share the original file.">
+  <link rel="canonical" href="https://kedarmayekar.github.io/hushpic/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://kedarmayekar.github.io/hushpic/">
+  <meta property="og:title" content="HushPic for Android">
+  <meta property="og:description" content="Hide an encrypted note in a picture and share it with someone you choose.">
+  <meta property="og:image" content="https://kedarmayekar.github.io/hushpic/nebula.webp">
+  <meta property="og:image:alt" content="A blue and copper nebula from the HushPic app">
+  <link rel="icon" href="hushpic-icon.webp" type="image/webp">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
-  <header class="wrap">
-    <a class="brand" href="./"><span aria-hidden="true">✦</span> HushPic</a>
+  <header class="site-header wrap">
+    <a class="brand" href="./"><img src="hushpic-icon.webp" width="36" height="36" alt="">HushPic</a>
     <nav aria-label="Main">
       <a href="#how-it-works">How it works</a>
+      <a href="#share">Sharing</a>
       <a href="#help">Help</a>
       <a href="https://kedarmayekar.github.io/hushpic-privacy/">Privacy</a>
     </nav>
   </header>
 
-  <main id="main" class="wrap">
-    <section class="hero" aria-labelledby="title">
-      <div>
-        <p class="label">HushPic for Android</p>
-        <h1 id="title">A private note <em>inside a picture.</em></h1>
-        <p class="intro">Choose a photo and write a message. HushPic encrypts the note on your phone and hides it in the image. The picture stays visible.</p>
-        <a class="button" href="#how-it-works">Send your first message <span aria-hidden="true">↓</span></a>
+  <main id="main" tabindex="-1">
+    <section class="hero wrap" aria-labelledby="title">
+      <div class="hero-copy">
+        <p class="eyebrow">HushPic for Android</p>
+        <h1 id="title">Hide a note <em>in a picture.</em></h1>
+        <p class="intro">Pick a photo and write a message for someone you choose. HushPic encrypts the note on your phone and embeds it in the image. The picture stays visible.</p>
+        <a class="button" href="#how-it-works">See how it works <span aria-hidden="true">↓</span></a>
       </div>
-      <details class="demo">
-        <summary>
-          <span class="scene" aria-hidden="true"><span class="moon"></span></span>
-          <span class="show">Reveal sample message</span>
-          <span class="hide">Hide sample message</span>
-        </summary>
-        <p>Meet me by the lake<br>when the stars come out. <span aria-hidden="true">✦</span></p>
-      </details>
+      <figure class="sample">
+        <details class="demo">
+          <summary>
+            <img class="demo-image" src="nebula.webp" width="960" height="640" alt="">
+            <span class="demo-toggle">
+              <span class="show">Reveal sample note</span>
+              <span class="hide">Hide sample note</span>
+              <span class="indicator" aria-hidden="true"></span>
+            </span>
+          </summary>
+          <div class="demo-message">
+            <p>Look up tonight.<br>We’ll be under the same sky.</p>
+          </div>
+        </details>
+        <figcaption>Interactive example. Create and open your own notes in the Android app.</figcaption>
+      </figure>
     </section>
 
-    <section id="how-it-works" aria-labelledby="steps">
-      <h2 id="steps">From invite to inbox</h2>
-      <ol>
+    <section class="section wrap" id="how-it-works" aria-labelledby="steps">
+      <h2 id="steps">From invite to reveal</h2>
+      <ol class="steps" role="list">
         <li>
+          <span class="step-number" aria-hidden="true">01</span>
           <h3>Exchange invites</h3>
-          <p>Both of you need HushPic. Create a profile on each phone, then scan each other’s QR codes or exchange invitation files.</p>
+          <p>Both people create a profile in HushPic. In <strong>My Invite</strong>, show your QR code or share an invite file. Each person saves the other’s invite.</p>
         </li>
         <li>
-          <h3>Hide your note</h3>
-          <p>Take a photo or pick one from your gallery. Choose your recipient, write your note and encrypt it. Add a custom font, GIF or effect for the reveal.</p>
+          <span class="step-number" aria-hidden="true">02</span>
+          <h3>Make your note</h3>
+          <p>Choose <strong>Add image</strong> or <strong>Take Photo</strong>, then tap <strong>Encrypt</strong>. Pick your recipient and write your note. Add a font, GIF, or visual effect to personalize the reveal.</p>
         </li>
         <li>
+          <span class="step-number" aria-hidden="true">03</span>
           <h3>Send the file</h3>
-          <p>Share the <strong>.hushpic</strong> file through your preferred app. Your recipient opens it in HushPic and selects you as the sender to read the note.</p>
+          <p>Share the <strong>.hushpic</strong> file through your preferred app. If it blocks the attachment, use the <strong>ZIP archive</strong> option.</p>
+        </li>
+        <li>
+          <span class="step-number" aria-hidden="true">04</span>
+          <h3>Open the note</h3>
+          <p>The recipient opens the original file with HushPic, selects you as the sender, and taps <strong>Decrypt</strong>.</p>
         </li>
       </ol>
     </section>
 
-    <section id="help" aria-labelledby="questions">
+    <section class="section wrap sharing" id="share" aria-labelledby="formats">
+      <div>
+        <h2 id="formats">Send the original file</h2>
+        <p>Photo compression, resizing, and screenshots can destroy the hidden note. Keeping the original file intact lets HushPic read it.</p>
+      </div>
+      <dl class="formats">
+        <div>
+          <dt>.hushpic</dt>
+          <dd>Choose this first. HushPic opens the package directly.</dd>
+        </div>
+        <div>
+          <dt>ZIP archive</dt>
+          <dd>Use this if your sharing app blocks <strong>.hushpic</strong>. Open the ZIP with HushPic.</dd>
+        </div>
+        <div>
+          <dt>Original PNG</dt>
+          <dd>Attach it as a file or document to avoid photo compression.</dd>
+        </div>
+      </dl>
+    </section>
+
+    <section class="section wrap privacy" aria-labelledby="privacy-title">
+      <div>
+        <h2 id="privacy-title">On-device encryption</h2>
+        <a class="text-link" href="https://kedarmayekar.github.io/hushpic-privacy/">Read the privacy policy <span aria-hidden="true">↗</span></a>
+      </div>
+      <div>
+        <p>HushPic encrypts and decrypts notes on your device. Your profile and private keys stay on your phone, and you can use HushPic without registering for an online account.</p>
+        <p>Your invite shares the public keys someone needs to send you an encrypted note. The app or service you choose handles file delivery. Ads and optional content downloads can use the internet.</p>
+      </div>
+    </section>
+
+    <section class="section wrap help" id="help" aria-labelledby="questions">
       <div>
         <h2 id="questions">HushPic help</h2>
-        <a href="mailto:hushpicapp@gmail.com">Email support ↗</a>
+        <a class="text-link" href="mailto:hushpicapp@gmail.com">Email support <span aria-hidden="true">↗</span></a>
       </div>
       <div class="answers">
-        <details open>
-          <summary>Which file should I send?</summary>
-          <p>Choose <strong>.hushpic</strong> first. If your sharing app blocks that format, choose <strong>ZIP archive</strong>. For <strong>Original PNG</strong>, attach it as a file or document. Sending it as a photo can compress the image and damage the message.</p>
+        <details>
+          <summary>Why won’t my note open?</summary>
+          <p>Check that you saved the sender’s invite and selected them in HushPic. If you received a screenshot or a resized photo, ask for the original .hushpic file or ZIP archive.</p>
         </details>
         <details>
-          <summary>Why won’t my message open?</summary>
-          <p>Check that you saved the sender’s invite and selected the right sender. If you received a resized picture or screenshot, ask for the original .hushpic file or ZIP archive.</p>
+          <summary>Can I set a note to open once or expire?</summary>
+          <p>When composing a note, you can enable <strong>One-time decrypt</strong> or choose an expiry. With one-time decrypt, finish reading before closing the note. HushPic enforces these settings on the receiving device. Copies and readable exports can still exist elsewhere.</p>
         </details>
         <details>
-          <summary>What does one-time decrypt do?</summary>
-          <p>It limits a message to one opening on the receiving device. Finish reading before you close it. Screenshots and copies on other devices are outside this protection.</p>
-        </details>
-        <details>
-          <summary>Where are my messages and keys stored?</summary>
-          <p>HushPic creates your profile and keeps your private keys on your device. You can use it without an online account. Clearing app storage deletes your keys and can make old messages unreadable.</p>
-          <p>The app you use to share a file handles delivery. See the <a href="https://kedarmayekar.github.io/hushpic-privacy/">privacy policy</a> for details about sharing, ads and optional downloads.</p>
+          <summary>What happens if I clear app storage?</summary>
+          <p>Clearing HushPic’s storage removes your local profile and private keys. Older messages encrypted for those keys can become unreadable.</p>
         </details>
       </div>
     </section>
   </main>
-  <footer class="wrap">
-    <span>HushPic by Starforger</span>
+
+  <footer class="site-footer wrap">
+    <p>HushPic by Starforger</p>
     <a href="https://kedarmayekar.github.io/hushpic-privacy/">Privacy policy</a>
     <a href="mailto:hushpicapp@gmail.com">hushpicapp@gmail.com</a>
   </footer>
